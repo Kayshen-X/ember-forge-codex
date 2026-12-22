@@ -1,0 +1,4 @@
+interface:
+  display_name: "战斗、掉落与平衡"
+  short_description: "复现实战反馈，用同一批种子对比敌人行为、冷却与成长曲线"
+  default_prompt: "使用 $godot-combat 检查普通模式里闪避与首领追击的强度，保留技能之间的差异并给出改前改后数据。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "战斗界面与演出"
+  short_description: "按截图调整动作、预警、视差和声音，在相同游戏状态下对比画面"
+  default_prompt: "使用 $godot-presentation 按截图整理战斗底栏，检查手柄、长键名和冷却状态，给我同场景前后对比。"

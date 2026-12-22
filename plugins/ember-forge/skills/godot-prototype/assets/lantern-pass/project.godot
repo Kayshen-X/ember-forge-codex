@@ -1,0 +1,18 @@
+config_version=5
+
+[application]
+config/name="Lantern Pass"
+run/main_scene="res://watch.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+boot_splash/minimum_display_time=0
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.035,0.068,0.13,1)

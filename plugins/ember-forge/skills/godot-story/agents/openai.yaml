@@ -1,0 +1,4 @@
+interface:
+  display_name: "互动剧情与多语言"
+  short_description: "把剧情线索融入玩家动作，验证跳过、回看、存档与多语言字幕"
+  default_prompt: "使用 $godot-story 把序章变成玩家能参与的悬念，检查跳过、回看和各语种的显示。"

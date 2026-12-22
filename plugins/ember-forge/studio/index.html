@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="ember" content="__FORGE_TOKEN__">
+  <title>余烬工坊 · Ember Forge</title>
+  <link rel="icon" href="/icon.png">
+  <link rel="stylesheet" href="/studio.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <button class="brand" data-tab="home"><img src="/icon.png" alt=""><span>余烬工坊<small>EMBER FORGE</small></span></button>
+  <nav aria-label="主导航">
+    <button data-tab="home">工作台</button><button data-tab="gallery">实机画廊</button>
+    <button data-tab="review">视觉验收</button><button data-tab="skills">技能库</button>
+  </nav>
+  <div class="right"><button id="engine" data-open="info" aria-label="引擎与工程信息">检查引擎</button><button data-open="help" aria-label="使用帮助" class="icon" data-ico="help"></button></div>
+</div></header>
+<main id="view" class="wrap"><div class="empty">正在打开本地工作区…</div></main>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<div id="notice" role="status" hidden></div>
+<div id="busy" role="status" hidden><span></span><strong></strong></div>
+<noscript>请启用本地 JavaScript 来打开工作台。</noscript>
+</body>
+</html>

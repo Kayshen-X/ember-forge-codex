@@ -1,0 +1,20 @@
+{
+  "name": "ember-game-tools",
+  "interface": {
+    "displayName": "Ember · 游戏开发工具"
+  },
+  "plugins": [
+    {
+      "name": "ember-forge",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ember-forge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

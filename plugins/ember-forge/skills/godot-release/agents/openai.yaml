@@ -1,0 +1,4 @@
+interface:
+  display_name: "测试与跨平台发行"
+  short_description: "检查 Godot 工程、隔离试玩存档，验证试玩版与故事版的交付证据"
+  default_prompt: "使用 $godot-release 检查当前 Godot 工程的发行准备，按平台区分原生运行和资源包验证。"

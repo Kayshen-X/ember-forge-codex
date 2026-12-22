@@ -1,0 +1,4 @@
+interface:
+  display_name: "余烬工坊 · 可视化工作台"
+  short_description: "打开本地界面，试玩 Godot 样例、创建工程、实机取帧和逐图评审"
+  default_prompt: "使用 $godot-studio 打开余烬工坊的可视化界面，确认能正常访问并给我入口。"

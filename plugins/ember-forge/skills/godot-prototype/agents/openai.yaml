@@ -1,0 +1,4 @@
+interface:
+  display_name: "可玩原型与关卡"
+  short_description: "从空目录搭起可以走位、战斗、选路并通关的 Godot 4 原型"
+  default_prompt: "使用 $godot-prototype 在新目录创建可玩的分支关卡，实际运行并给出启动入口。"
