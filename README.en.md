@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="README.md">简体中文</a> · <b>English</b> ·
-  <a href="https://github.com/ZSeven-W/ember-forge-codex/releases/latest">Releases</a> ·
+  <a href="https://github.com/Kayshen-X/ember-forge-codex/releases/latest">Releases</a> ·
   <a href="VERIFICATION.md">Test notes (Chinese)</a>
 </p>
 
@@ -19,7 +19,7 @@
 Paste this into a local Codex session with terminal access.
 
 ```text
-Install Ember Forge from https://github.com/ZSeven-W/ember-forge-codex following README.en.md. Verify the plugin is enabled, open its local studio and give me the live URL. Preserve existing projects and other plugin settings.
+Install Ember Forge from https://github.com/Kayshen-X/ember-forge-codex following README.en.md. Verify the plugin is enabled, open its local studio and give me the live URL. Preserve existing projects and other plugin settings.
 ```
 
 **Start a new Codex session after installation.** Use this prompt to open the workbench again.
@@ -37,14 +37,14 @@ The workbench interface and skill guides are in Simplified Chinese. Click **运�
 Use a [Codex CLI with plugin support](https://developers.openai.com/codex/cli/), Git and Python 3.10 or later. The studio uses the Python standard library. You can browse the gallery and create projects without the engine. Install the [standard Godot 4 editor](https://godotengine.org/download/) for play, checks and captures. Rendering requires a graphical display.
 
 ```sh
-codex plugin marketplace add ZSeven-W/ember-forge-codex --ref main
+codex plugin marketplace add Kayshen-X/ember-forge-codex --ref main
 codex plugin add ember-forge@ember-game-tools
 codex plugin list --marketplace ember-game-tools --json
 ```
 
 Look for `ember-forge@ember-game-tools` with both `installed` and `enabled` set to `true`. Start a new session. Use `/plugins` in the CLI to browse installed plugins. Restart the desktop app if it still shows an older list. See OpenAI's [marketplace guide](https://developers.openai.com/plugins/build/plugins) and [plugin usage notes](https://learn.chatgpt.com/docs/plugins).
 
-**ZIP installation**　Download the `-marketplace.zip` file from [Releases](https://github.com/ZSeven-W/ember-forge-codex/releases/latest). Extract it to a permanent location. From the directory containing `.agents/plugins/marketplace.json`, run `codex plugin marketplace add .` in place of the first command above, then run the remaining two commands. The smaller `-plugin.zip` contains the plugin only.
+**ZIP installation**　Download the `-marketplace.zip` file from [Releases](https://github.com/Kayshen-X/ember-forge-codex/releases/latest). Extract it to a permanent location. From the directory containing `.agents/plugins/marketplace.json`, run `codex plugin marketplace add .` in place of the first command above, then run the remaining two commands. The smaller `-plugin.zip` contains the plugin only.
 
 ## Six skills to try
 

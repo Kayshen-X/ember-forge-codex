@@ -10,7 +10,7 @@
 
 <p align="center">
   <b>简体中文</b> · <a href="README.en.md">English</a> ·
-  <a href="https://github.com/ZSeven-W/ember-forge-codex/releases/latest">下载发行包</a> ·
+  <a href="https://github.com/Kayshen-X/ember-forge-codex/releases/latest">下载发行包</a> ·
   <a href="VERIFICATION.md">验证记录</a>
 </p>
 
@@ -19,7 +19,7 @@
 把下面这句话复制到有本机终端权限的 Codex 会话中。
 
 ```text
-请按 https://github.com/ZSeven-W/ember-forge-codex 的 README 安装余烬工坊，检查插件已启用，打开本机图形工作台并给我可访问的链接。保留已有工程和其他插件配置。
+请按 https://github.com/Kayshen-X/ember-forge-codex 的 README 安装余烬工坊，检查插件已启用，打开本机图形工作台并给我可访问的链接。保留已有工程和其他插件配置。
 ```
 
 安装完成后，**新开一个 Codex 会话**。在对话框发送下面这句话，以后也用它重新打开工作台。
@@ -39,7 +39,7 @@
 在系统终端执行以下命令。第一条添加 GitHub 市场，第二条安装插件，第三条检查安装结果。
 
 ```sh
-codex plugin marketplace add ZSeven-W/ember-forge-codex --ref main
+codex plugin marketplace add Kayshen-X/ember-forge-codex --ref main
 codex plugin add ember-forge@ember-game-tools
 codex plugin list --marketplace ember-game-tools --json
 ```
@@ -57,7 +57,7 @@ codex plugin list --marketplace ember-game-tools --json
 <details>
 <summary>从发行 ZIP 安装，或在本地开发插件</summary>
 
-在 [Releases](https://github.com/ZSeven-W/ember-forge-codex/releases/latest) 下载文件名以 `-marketplace.zip` 结尾的完整包，解压到固定位置。进入含 `README.md` 和 `.agents/plugins/marketplace.json` 的目录运行下面三条命令。也可以从 Git 克隆的仓库根目录执行。
+在 [Releases](https://github.com/Kayshen-X/ember-forge-codex/releases/latest) 下载文件名以 `-marketplace.zip` 结尾的完整包，解压到固定位置。进入含 `README.md` 和 `.agents/plugins/marketplace.json` 的目录运行下面三条命令。也可以从 Git 克隆的仓库根目录执行。
 
 ```sh
 codex plugin marketplace add .
