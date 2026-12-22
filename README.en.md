@@ -28,7 +28,17 @@ Install Ember Forge from https://github.com/Kayshen-X/ember-forge-codex followin
 Use $ember-forge:godot-studio to open the local workbench with the built-in Lantern Pass demo.
 ```
 
-The workbench interface and skill guides are in Simplified Chinese. Click **运行游戏** to play. Click **新建工程** to create a separate editable project in the EmberForge folder under your home directory. Open that project in Codex for further changes.
+The workbench interface and skill guides are in Simplified Chinese. Click **运行游戏** to play. Click **新建工程** to create a separate local copy for study, debugging and testing under `EmberForge/<project name>/` in your home directory.
+
+## Lantern Pass demo copyright
+
+**© 2026 [Kayshen-X](https://github.com/Kayshen-X). I own the copyright in the bundled game demo Lantern Pass (《灯火渡》). All rights reserved.**
+
+You may play the demo locally, study its code and modify a local copy for personal learning and testing. Public access to the repository, downloading the demo or clicking **新建工程** does not grant permission to develop sequels, distribute the demo or use it commercially.
+
+**Except where permitted by law, using protected content from Lantern Pass, including its character designs, artwork, story or code, to create or distribute a sequel, prequel, spin-off, remake, port, reskin or other derivative work without my prior written permission constitutes copyright infringement.** Free distribution, attribution or a change of title does not replace permission.
+
+This notice applies only to the Lantern Pass demo. You can use Ember Forge to create your own original games independently. Third-party components remain the property of their respective rights holders.
 
 ![Ember Forge home screen, scene gallery and test controls](plugins/ember-forge/assets/studio.png)
 
